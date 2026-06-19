@@ -1,7 +1,7 @@
 # CyberScope SOC Dashboard 🛡️
 
 A professional, enterprise-grade **Security Operations Center (SOC) dashboard** with a futuristic cyberpunk dark theme. Visualizes real-time (simulated) global cyber attack data on a world map with advanced analytics.
-
+🔗 Live Demo: https://cyber-scope-ten.vercel.app/
 
 ## ✨ Features
 
@@ -27,6 +27,7 @@ A professional, enterprise-grade **Security Operations Center (SOC) dashboard** 
 | Streaming | Server-Sent Events (SSE) |
 
 ## 🚀 Getting Started
+👉 https://cyber-scope-ten.vercel.app/
 
 ### Prerequisites
 - Node.js >= 18
@@ -36,7 +37,7 @@ A professional, enterprise-grade **Security Operations Center (SOC) dashboard** 
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/cyber-attack-visualizer.git
+git clone https://github.com/Nand0ana00/cyber-attack-visualizer.git
 cd cyber-attack-visualizer
 
 # Install backend dependencies
