@@ -2,7 +2,6 @@
 
 A professional, enterprise-grade **Security Operations Center (SOC) dashboard** with a futuristic cyberpunk dark theme. Visualizes real-time (simulated) global cyber attack data on a world map with advanced analytics.
 
-![CyberScope Banner](https://img.shields.io/badge/CyberScope-SOC%20Dashboard-blue?style=for-the-badge&logo=shield&logoColor=white)
 
 ## ✨ Features
 
